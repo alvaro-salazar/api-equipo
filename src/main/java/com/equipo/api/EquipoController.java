@@ -20,5 +20,10 @@ public class EquipoController {
     // Cada integrante del equipo agrega su método en esta sección.
     // Rama: feature/tu-nombre
     // ─────────────────────────────────────────────────────────────────
+    @GetMapping("Yeison-Carmona")
+    public String saludo() {
+        return "Hola, soy Yeison y este es mi endpoint.";
+    }
+
 
 }
