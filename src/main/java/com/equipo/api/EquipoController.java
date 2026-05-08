@@ -20,6 +20,7 @@ public class EquipoController {
     // Cada integrante del equipo agrega su método en esta sección.
     // Rama: feature/tu-nombre
     // ─────────────────────────────────────────────────────────────────
+<<<<<<< HEAD
     @GetMapping("Yeison-Carmona")
     public String saludo() {
         return "Hola, soy Yeison y este es mi endpoint.";
@@ -27,3 +28,18 @@ public class EquipoController {
 
 
 }
+=======
+    // ─────────────────────────────────────────────────────────────────
+    // ZONA DE TRABAJO DEL EQUIPO
+    // ─────────────────────────────────────────────────────────────────
+
+    @GetMapping("/Juan-Esteban-Rodriguez")
+    public String saludo() {
+        return "Hola, soy Juan-Esteban-Rodriguez y este es mi endpoint.";
+    }
+
+}
+
+
+
+>>>>>>> origin/develop
