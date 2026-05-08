@@ -1,6 +1,7 @@
 package com.equipo.api;
 
 import java.util.List;
+
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
@@ -27,6 +28,14 @@ public class EquipoController {
     @GetMapping("/ruben-garzon")
     public String saludoB() {
         return "Hola, soy ruben-garzon y este es mi endpoint.";
+
+    // Rama: feature/tu-nombre
+    // ─────────────────────────────────────────────────────────────────
+    
+    @GetMapping("/Andrey")
+    public String saludoB() {
+        return "Hola, soy Andrey y este es mi endpoint.";
+
     }
 
     @GetMapping("/Sebastian")
@@ -34,4 +43,3 @@ public class EquipoController {
         return "Hola, soy Sebastian y este es mi endpoint.";
     }
 }
-
