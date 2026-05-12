@@ -15,10 +15,21 @@ public class EquipoController {
         return List.of("Equipo listo. Cada integrante agrega su endpoint abajo.");
     }
 
-    // ─────────────────────────────────────────────────────────────────
-    // ZONA DE TRABAJO DEL EQUIPO
-    // Cada integrante del equipo agrega su método en esta sección.
-    // Rama: feature/tu-nombre
-    // ─────────────────────────────────────────────────────────────────
+    @GetMapping("Steven")
+    public String saludo() {
+        return "Hola, soy Steven y este es mi endpoint.";
+    }
+
+    @GetMapping("Yeion-Carmona")
+    public String saludo2() {
+        return "Hola, soy Yeison-Carmona y este es mi endpoint.";
+    }
+    @GetMapping("/Juan-Esteban-Rodriguez")
+    public String saludo3() {
+        return "Hola, soy Juan-Esteban-Rodriguez y este es mi endpoint.";
+    }
 
 }
+
+
+
